@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(circle at top, #222831 0%, #14181f 55%, #050608 100%);
+  color: #eee;
+  font-family: "Indie Flower", cursive;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.container {
+  width: 80%;
+  max-width: 900px;
+  margin: 3rem auto 0;
+  text-align: center;
+  padding: 2.5rem 2rem 3rem;
+  border-radius: 24px;
+  background: rgba(11, 15, 25, 0.9);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(255, 255, 255, 0.03);
+}
+
+h1 {
+  margin-bottom: 2.5rem;
+  font-family: "Lobster", cursive;
+  text-shadow: 0 0 18px rgba(0, 0, 0, 0.8);
+  font-size: 3.8rem;
+  color: #f4f4f4;
+  letter-spacing: 3px;
+}
+
+.dice {
+  text-align: center;
+  display: inline-block;
+  margin: 0 1.5rem;
+  padding: 1.5rem 1.2rem 1.8rem;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #181f2b, #101520);
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.7),
+    0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+
+p {
+  font-size: 1.6rem;
+  color: #c1e1ff;
+  margin-bottom: 1rem;
+}
+
+img {
+  width: 80%;
+  max-width: 180px;
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.7));
+}
+
+footer {
+  margin: 2rem 0 1.5rem;
+  color: #bfc3d1;
+  text-align: center;
+  font-family: "Indie Flower", cursive;
+  font-size: 1.1rem;
+  opacity: 0.7;
+}
+
+.footer-brand {
+  letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 2rem 1.5rem 2.5rem;
+  }
+
+  h1 {
+    font-size: 2.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .dice {
+    display: block;
+    margin: 0 auto 1.5rem;
+    width: 80%;
+  }
+
+  img {
+    max-width: 140px;
+  }
+}
